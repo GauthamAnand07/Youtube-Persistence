@@ -1,0 +1,69 @@
+# 75 Hard transcript review: specified creators
+
+## Scope and method
+
+This review uses the creator groups and date boundaries specified by the user. Each conclusion separates an explicit statement in a transcript from an inference based only on the absence of later videos. Where a requested endpoint transcript is missing, the limitation is stated rather than filled with assumptions.
+
+## Full completion
+
+### 80 vlogs
+
+- Start reviewed: **2024-10-03 — “Starting 75 HARD as a Couple: Day 1 – Can We Do This?”**
+- End reviewed: **2024-12-16 — “Day 75 of 75 Hard – We Did It Together!”**
+- Reason for starting: The first transcript does not give a clear verbal explanation of why they began. It shows the couple jointly starting the structured challenge and immediately organizing the required walk/workout, food, water, and meal preparation. The defensible interpretation is a shared commitment to the challenge and its routine; a more specific motive such as weight loss should not be claimed from this transcript.
+- Ending: Explicit completion. The Day 75 video announces that they completed 75 Hard. Rather than describing a reason for stopping, she says she does not want to “fall off,” wants to keep the good habits while rearranging her schedule, considers Phase 1, and plans to attend a workout class on Day 76. She also notes increased strength and the support of the fitness community.
+- Classification: **Completed; no stopping reason applies.** The intended transition is continuation in a less rigid or next-phase form.
+
+### What Rissa Knows
+
+- Start reviewed: **2024-08-01 — “75 Hard | Day 1 | Journey to Lose 100 Pounds”**
+- End requested: **2024-10-14 — “I COMPLETED 75 Hard | Day 75 | Before and After | Journey to Lose 100 Pounds”**
+- Reason for starting: She wanted a major life change and a stronger push than 75 Soft. She says she needed to do something extremely hard and outside her comfort zone instead of continuing to ease through things. Her goals include losing weight, improving stamina and focus, establishing a routine, showing up for herself, and changing her life. She also explains that she stockpiled videos before publishing them so that the pressure of posting would not distract her from the challenge itself.
+- Ending: The final video title explicitly records completion. However, a subtitle/transcript for the requested 2024-10-14 video is not present in the creator’s subtitle folder, so the final video’s detailed reflections cannot be extracted from transcript evidence.
+- Classification: **Completed.** No stopping reason is supported; the only firm endpoint evidence available is the explicit completion title and Day 75 metadata.
+
+## Reasonable completion
+
+### Alyssa Orlando
+
+- Start reviewed: **2025-09-09 — “75 Hard Challenge Day 1 | Starting My Transformation Journey”**
+- End reviewed: **2025-10-13 — “75 HARD DAY 35 SLOW DAY”**
+- Reason for starting: She wanted to change her thought process and bring order and centeredness to her life. She describes herself as an extreme overthinker who can freeze when deciding where to begin, and admits she starts things without always finishing them. She records the challenge for accountability and hopes the audience/community will help keep her posting and moving. She presents 75 Hard as the first step toward completing the full Live Hard program and emphasizes mental discipline and accountability, not only physical change.
+- Ending: **No explicit acknowledgment of stopping.** On Day 35 she says morning walking has become automatic and that the routine is turning into a habit. She says the challenge is going well and plans meal preparation and weekly organization. She is dissatisfied with limited stomach/weight change and suspects increased hunger and calories are contributing to a plateau, but still says she wants results by the time the challenge is finished.
+- Classification: The last requested transcript shows active continuation. The dataset boundary does not establish a reason for stopping. The most that can be said is that dissatisfaction with physical results and diet organization were pressures, not stated causes of quitting.
+
+### Baxley Vision
+
+- Start requested: **2021-12-16 — “001 - 75 HARD DAY 1-3 DOMINATED”**
+- End reviewed: **2022-01-31 — “DAY 50 75 HARD”**
+- Reason for starting: A transcript for the requested 2021-12-16 start video is not present in the subtitle folder, so the original starting rationale cannot be extracted reliably from that endpoint.
+- Ending: **No explicit acknowledgment of stopping.** On Day 50 he says he is still doing 75 Hard and is completing his second workout. He describes the program as helping him stop running from himself, become comfortable with being introverted, stop performing for other people’s approval, become aware of his emotions, and build a routine in which he feels happier and more authentic. He acknowledges that it is difficult and that he has cried during the process, but closes by saying he will keep “crushing” the challenge and continue learning about himself.
+- Classification: The requested end transcript shows strong continuation rather than withdrawal. There is no transcript-supported reason for stopping.
+
+## Minimal completion
+
+### Azula Jean Vlogs
+
+- Start reviewed: **2021-10-15 — “75 Hard: Day 1”**
+- End reviewed: **2021-10-23 — “75 Hard: Starting Over”**
+- Reason for starting: She presents the day as potentially life-changing and wants to change her mindset and lifestyle through a demanding routine. She wants self-improvement through nonfiction reading, stronger everyday habits, and progress in areas where she feels she falls short. She specifically wants to study finances and business because she struggles with spending, earning, saving, and managing money.
+- Ending: Explicit acknowledgment that she gave up. She says she is happier having given up than continuing. She plans to eat freely for the weekend and start over on Monday. She does not identify the exact missed rule or concrete incident that caused the failure.
+- Classification: **Explicit stop/failure, with no explicit causal reason.** Relief after stopping and the desire for a short break are stated; the precise reason must remain unknown.
+
+### Dakota Williams
+
+- Start reviewed: **2022-01-03 — “75 Hard Prep”**
+- End reviewed: **2022-01-14 — “75 HARD, DAY 11 ‘QUICK UPDATE’”**
+- Reason for starting: He had attempted the challenge before and failed around Day 15 after a trip to Las Vegas, but wanted 2022 to be a reset. After losing about 30 pounds, he saw 75 Hard as a way to push himself further physically, emotionally, and mentally. He removed social media and computer games, meal-prepared, and added personal goals involving self-reflection, daily videos, coding/career development, relationships, skin care, and seven to eight hours of sleep. His framing is immediate action toward dreams and goals: he says there is nothing holding him back and asks “why not now?”
+- Ending: **No explicit acknowledgment of stopping.** On Day 11 he is exhausted and makes a short update, but says the challenge is going really well. He reports completing both workouts, the progress photo, water, and healthy food, with only the ten pages of reading left before bed. He anticipates a busy family birthday and weekend and says the next video may be delayed, but he also says he will update viewers tomorrow.
+- Classification: The final requested transcript shows fatigue and scheduling pressure, but continued compliance and an intention to continue. These pressures should not be converted into a claimed stopping reason.
+
+## Cross-case comparison
+
+The full completers frame 75 Hard as a gateway to durable habits or a larger transformation: 80 vlogs explicitly plans to retain habits after Day 75, while What Rissa Knows sought an intentionally difficult break from comfort and routine drift. Among the reasonable and minimal cases, the final transcript often does **not** document a failure. Alyssa, Baxley, and Dakota are still engaged at their last requested endpoint. Only Azula explicitly says she gave up, and even she does not identify the exact rule violation or precipitating event. Therefore, absence of later videos should be coded separately from an explicit self-reported stop reason.
+
+## Data limitations
+
+- What Rissa Knows: the requested 2024-10-14 final video exists in the dataset metadata/title, but its subtitle file is absent.
+- Baxley Vision: the requested 2021-12-16 start video exists, but its subtitle file is absent.
+- For Alyssa Orlando, Baxley Vision, and Dakota Williams, the last requested transcript contains no explicit statement that the creator stopped. Any later discontinuation reason is unknown from these endpoint transcripts.

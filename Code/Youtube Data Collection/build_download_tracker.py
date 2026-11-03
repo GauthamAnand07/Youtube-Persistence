@@ -125,6 +125,50 @@ def read_download_records(output_dir: Path) -> list[dict[str, object]]:
             "Media File": str(media_path.relative_to(output_dir)),
         }
 
+    # Include completed media even when a matching metadata JSON is unavailable.
+    # This makes tracker counts reflect the actual finished files on disk, not logs.
+    for video_id, media_path in media_by_id.items():
+        if video_id in records_by_id:
+            continue
+
+        try:
+            media_stat = media_path.stat()
+            downloaded_at = datetime.fromtimestamp(
+                media_stat.st_mtime
+            ).astimezone().isoformat(timespec="seconds")
+            file_size_bytes = media_stat.st_size
+        except OSError:
+            downloaded_at = ""
+            file_size_bytes = 0
+
+        stem = re.sub(
+            rf"\s*\[{re.escape(video_id)}\]\s*$", "", media_path.stem
+        )
+        file_match = re.match(
+            r"(?:(\d{4}-\d{2}-\d{2}|unknown-date)\s+-\s+\d+\s+-\s+)?(.*)",
+            stem,
+        )
+        upload_date = ""
+        title = stem
+        if file_match:
+            parsed_date = file_match.group(1)
+            upload_date = "" if parsed_date in (None, "unknown-date") else parsed_date
+            title = file_match.group(2).strip() or stem
+
+        records_by_id[video_id] = {
+            "Vlogger": media_path.parent.parent.name.rstrip("#").strip(),
+            "Video Title": title,
+            "Challenge Day": extract_challenge_day(title),
+            "Video ID": video_id,
+            "Upload Date": upload_date,
+            "Duration Minutes": 0,
+            "File Size MiB": round(file_size_bytes / (1024 * 1024), 2),
+            "Video URL": f"https://www.youtube.com/watch?v={video_id}",
+            "Channel ID": "",
+            "Downloaded At": downloaded_at,
+            "Media File": str(media_path),
+        }
+
     return sorted(
         records_by_id.values(),
         key=lambda row: (

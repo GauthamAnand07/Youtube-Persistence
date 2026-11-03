@@ -118,9 +118,8 @@ def build_options(
     output_dir.mkdir(parents=True, exist_ok=True)
 
     channel_dir = output_dir / "%(channel,uploader|Unknown Channel)s"
-    filename = "%(upload_date>%Y-%m-%d|unknown-date)s - %(title)s [%(id)s].%(ext)s"
+    filename = "%(upload_date>%Y-%m-%d|unknown-date)s - %(playlist_index)03d - %(title)s [%(id)s].%(ext)s"
     media_folder = "audio" if args.audio_only else "videos"
-
     options: dict = {
         "outtmpl": {
             "default": str(channel_dir / media_folder / filename),
