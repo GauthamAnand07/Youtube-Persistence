@@ -1,0 +1,75 @@
+Random seed: 7505
+Creators: RosetheLourdes, Body On Purpose with Chris, JohansenFF, Gireesh Fitness, Dasia Sade
+
+2D_LANDMARK
+feature  median_creator_variance  mean_creator_variance  creators
+   x_16             51155.145689           58665.085191         5
+   x_15             51101.688876           58373.562806         5
+   x_26             50961.387480           58050.927601         5
+   x_14             50920.550705           57910.307919         5
+   x_25             50468.198196           57403.080700         5
+   x_13             50392.746624           57160.182056         5
+   x_21             50020.148272           52873.887526         5
+   x_24             49845.323940           56308.602627         5
+   x_18             49734.061511           51383.980457         5
+   x_17             49726.346325           51062.691619         5
+
+3D_LANDMARK
+feature  median_creator_variance  mean_creator_variance  creators
+    Z_8            434011.397600          474358.143481         5
+    Z_7            433661.416610          474530.024835         5
+   Z_58            433037.879927          475043.319636         5
+    Z_9            433016.302456          473946.447682         5
+   Z_59            432938.006343          475223.630741         5
+   Z_57            432798.370377          474797.426624         5
+    Z_6            432610.689894          475076.998976         5
+    Z_0            432600.140903          478268.803791         5
+   Z_14            432396.742527          476961.213489         5
+   Z_67            432343.273160          474979.987717         5
+
+ACTION_UNIT
+feature  median_creator_variance  mean_creator_variance  creators
+ AU25_r                 0.849429               1.000707         5
+ AU07_r                 0.773903               0.748013         5
+ AU01_r                 0.679296               0.782867         5
+ AU02_r                 0.661627               0.927553         5
+ AU45_r                 0.620488               0.974522         5
+ AU04_r                 0.608426               0.618292         5
+ AU05_r                 0.564226               0.556075         5
+ AU14_r                 0.557948               0.626727         5
+ AU26_r                 0.544763               0.614085         5
+ AU20_r                 0.513341               0.538440         5
+
+GAZE
+     feature  median_creator_variance  mean_creator_variance  creators
+gaze_angle_x                 0.074183               0.062729         5
+    gaze_1_x                 0.060796               0.052589         5
+    gaze_0_x                 0.060604               0.055550         5
+gaze_angle_y                 0.037822               0.033678         5
+    gaze_0_y                 0.031584               0.028997         5
+    gaze_1_y                 0.030388               0.028774         5
+    gaze_0_z                 0.006958               0.006227         5
+    gaze_1_z                 0.006236               0.005765         5
+
+HEAD_POSE
+feature  median_creator_variance  mean_creator_variance  creators
+pose_Tz            491127.778935          525618.747476         5
+pose_Tx             89057.652638           96591.932597         5
+pose_Ty             34554.682798           38220.215176         5
+pose_Ry                 0.097565               0.087774         5
+pose_Rx                 0.051003               0.048674         5
+pose_Rz                 0.026645               0.025588         5
+
+MODEL_PARAMETER
+     feature  median_creator_variance  mean_creator_variance  creators
+ eye_lmk_Z_8            328963.664728          354552.518313         5
+ eye_lmk_Z_9            328939.601974          354540.690654         5
+eye_lmk_Z_19            328890.378801          354484.046555         5
+eye_lmk_Z_10            328790.199355          354457.317927         5
+eye_lmk_Z_18            328778.842448          354410.071328         5
+ eye_lmk_Z_1            328734.197717          354472.526589         5
+ eye_lmk_Z_0            328714.168164          354412.908669         5
+eye_lmk_Z_17            328639.861162          354316.235997         5
+eye_lmk_Z_11            328564.827549          354313.712903         5
+ eye_lmk_Z_2            328547.625688          354370.798427         5
+

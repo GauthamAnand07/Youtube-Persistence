@@ -1,0 +1,461 @@
+HOW WE SORTED THE 75 HARD VIDEOS (SIMPLE VERSION)
+=================================================
+
+What we did
+-----------
+
+We looked at 92 creators who made videos about 75 Hard. For each one, we
+read two videos: their first one and their last one. Then we wrote down
+two things:
+
+1. Why did they start?
+2. How did it end?
+
+These labels are a first guess to help with research. They are not proven
+facts about what anyone felt or did.
+
+How we picked the videos
+------------------------
+
+- We looked in each creator's folder for video transcripts (the written
+  words of the video).
+- Each transcript file has a date in its name, so we could tell which
+  video came first and which came last.
+- If there was more than one copy of the same video, we picked the best
+  one: first the computer-made copy, then the original English captions,
+  then the normal English captions.
+- 90 creators had videos we could read. Two did not (processing_logs
+  and Toshu), so they are not counted.
+
+Why they started
+----------------
+
+We read the first video and looked for the words they used.
+
+- Health or weight: they talked about losing weight, getting
+  healthy, getting fit, or getting in shape.
+- Discipline: they talked about discipline, being consistent,
+  mental toughness, self-control, routines, or building habits.
+- Personal change: they talked about changing their life, becoming
+  a better version of themselves, or improving themselves.
+- Challenge or curiosity: they talked about testing themselves,
+  seeing if they could do it, or proving something to themselves.
+- Friends or sharing: they talked about doing it with someone
+  else, keeping themselves accountable, filming the journey, YouTube,
+  or the community.
+- No clear reason: we could not find a clear reason in the first
+  video.
+
+How it ended
+------------
+
+We read the last video and its title. We check the list below from top
+to bottom, and the first one that matches is the answer.
+
+1. Finished. The video says they completed 75 Hard or reached
+   Day 75. Saying "I will finish" does not count — it has to be
+   something that already happened. If the last video is only Day 11,
+   a "finished" line in it is about an old try, not this one, so it
+   does not count.
+2. Quit or stopped, or restarted — whichever they said last. If
+   the video says both "I gave up" and "I'm starting over", the one
+   they said last wins.
+3. Quit or stopped. They say "I quit", "I gave up", "I failed the
+   challenge", "I had to end the challenge", or "I ended up stopping".
+   Saying "I quit my job" does not count. Saying "I failed" about a
+   movie does not count. And if they take it back right away — "I
+   failed, but I have stuck to it, I'm continuing" — that is not a
+   quit. But just saying "I kept going" after failing does not take
+   back a quit.
+4. Finished, from the title. The last video's title says Day 75,
+   "completed", "finale", "final day", "after 75 Hard", or "we did it".
+   A title like this beats a "restart" mentioned in the video.
+5. Restarted. They are really starting over right now — "I am
+   starting over, back to day one". Just planning to restart later
+   ("I'll start over on Monday") does not count. Neither does
+   explaining the rule ("if you fail, you have to restart").
+6. Quit or stopped, from the title. The title says "failed",
+   "quit", or "gave up". "I Quit the Winter Arc" does not count, and
+   quitting a job does not count.
+7. Restarted, from the title. The title says "starting over" or
+   "restart".
+8. Paused because of health. The video mentions being sick, hurt,
+   in pain, or at the doctor in the same sentence as stopping — and
+   does not say nearby that they kept going ("we didn't quit", "I'm
+   not going to quit"). Being ill but saying "we didn't quit" is not
+   a pause.
+9. Still going. The last video is in the middle of the challenge
+   and they talk about a day number, still going, still fighting,
+   continuing, tomorrow, or the next day.
+10. No clear ending. The videos just stop, with no clear statement
+    about what happened.
+
+The 7 we checked by hand
+------------------------
+
+Seven creators computer-made transcripts were too messy to trust, so
+we checked their real videos on YouTube ourselves and wrote down the
+true answer. Those seven are marked "verified" in the results:
+
+- Alyssa Orlando — still going. Her "starting over" is a plan for
+  after she finishes, not now.
+- Azula Jean Vlogs — quit. She gave up and will restart on Monday.
+- Hunter Fulop — quit. He ended the series and will retry in a few
+  weeks.
+- Lifewithtemeatryus — still going. "Ready to restart" was just a
+  wish, on Day 60.
+- Morgan Green — quit. She stopped after a few weeks.
+- KD SHARMA — still going. Day 23, no restart, he says he will see
+  viewers tomorrow.
+- Millicent — still going. She had the flu but kept going.
+
+What we found
+-------------
+
+90 creators were counted.
+
+Why they started:
+
+- Challenge or curiosity: 23
+- Friends or sharing: 22
+- Discipline: 16
+- Health or weight: 6
+- Personal change: 2
+- No clear reason: 21
+
+How it ended:
+
+- Finished: 31
+- Quit or stopped: 10
+- Restarted: 1
+- Paused because of health: 0
+- Still going: 33
+- No clear ending: 15
+
+Zero paused does not mean nobody ever paused. The earlier version
+labelled three people as paused, and all three were wrong when we
+checked their real videos. So this version is stricter about what
+counts as a pause.
+
+How we know the method works
+----------------------------
+
+We tested the method on 65 short made-up examples, and it got all 65
+right. We also tested it on the real YouTube videos we checked by
+hand: it agreed with our hand-check on 24 out of 24 fresh transcripts
+and 7 out of 7 video pages.
+
+What this cannot tell you
+-------------------------
+
+- These are guesses from words in videos, not proof of what happened.
+  A creator might have finished without saying so, or stopped filming
+  without stopping the challenge.
+- The computer-made transcripts sometimes get words wrong. One video's
+  transcript says "My name is Day 75", which is clearly a mistake.
+- The first and last videos we could read are not always one single
+  try at 75 Hard. Some creators tried more than once.
+- "Stopped" in our results only means the label says they stopped. It
+  is not a separate thing we measured.
+- Do not use these numbers as final research results without reading
+  the hand-check notes in manual_verification_v7.md.
+
+
+
+
+CATEGORIZATION METHODOLOGY (v7)
+
+
+Purpose
+This analysis screens every creator's earliest and latest available dated
+transcript for stated reasons for starting 75 Hard and evidence about what
+happened at the end. The categories are heuristic research aids, not
+verified psychological conclusions.
+Version 7 is the frozen classifier. It was built from a full manual check
+on YouTube (2026-11-08): all 7 quit videos, all 5 restarted videos, all
+title-only completions, and the Tier 2 weak completions — 30 videos in
+total, checked against fresh YouTube captions and, where captions were
+unavailable, against the video page and description in a browser. The
+manual evidence is in manual_verification_v7.md. Seven rows whose local
+transcripts cannot be trusted carry a verified override (see below).
+Transcript selection
+Search each channel's subtitles folder for SRT, VTT, TXT, SBV, and
+   ASS files.
+Require a YYYY-MM-DD date in the filename.
+Group alternate subtitle versions by YouTube ID (the 11-character ID
+   in square brackets in the filename).
+For each video, prefer local Whisper transcripts, then
+   original-English subtitles (en-orig), then standard English
+   subtitles; ties are broken by larger file size.
+Sort by filename date and analyze the earliest transcript (starting
+   reason) and the latest transcript (outcome). The last video's title
+   is taken from the latest transcript's filename, with the leading
+   date, the YouTube ID, and the extension stripped off.
+FIRST and LAST are the earliest and latest dated subtitle files on disk,
+not necessarily one contiguous Day 1–75 attempt. A creator can have
+several attempts in the same folder (for example, a video about a
+completed 75 Hard in 2021 followed by a later, failed attempt).
+Starting-reason categories
+The starting reason is classified from the FIRST transcript only. Each
+category is scored by how many of its patterns match; the highest score
+wins (ties broken alphabetically). The patterns are case-insensitive.
+health_or_weight_change — losing weight, weight loss, getting
+  healthy, healthier, fitness, getting in shape, body fat.
+discipline_or_mental_toughness — discipline, mental toughness,
+  consistency, self-control, building habits, routine.
+personal_transformation — changing one's life, becoming a better
+  version of oneself, transformation, self-improvement, working on
+  oneself, resetting one's life.
+challenge_or_curiosity — challenging oneself, seeing if one can
+  do it, proving something to oneself, trying 75 Hard, wanting a
+  challenge.
+accountability_or_social — accountability, doing it with a
+  friend/partner/spouse, documenting the journey, YouTube, community.
+no_explicit_start_reason — no sufficiently direct starting
+  reason was found in the first transcript.
+The start logic has not changed since v1. A start category is never
+overridden by the manual verification.
+Outcome categories
+The outcome is classified from the LAST transcript and its title.
+"Body" means the transcript text; "title" means the last video's title.
+completed_or_day_75 — direct evidence of Day 75, completing
+  75 Hard, finishing the challenge, or making it through Day 75.
+explicitly_quit_or_stopped — direct statements about quitting,
+  stopping, giving up, failing, or being unable to continue.
+restarted_or_reset — statements about starting over, restarting,
+  resetting, or returning to Day 1, when the restart is actually
+  happening (see the restart rules below).
+paused_health_or_injury — a health, illness, injury, medical, or
+  pain word in the same sentence as a stop word, with no continuation
+  nearby (see the health rules below).
+still_participating_at_last_video — the last transcript still
+  discusses a challenge day, continuing, the next day, or tomorrow's
+  challenge activities.
+no_explicit_stopping_acknowledgment — the available series ends
+  without an explicit statement that the creator stopped.
+Classification priority (v7, as implemented)
+The order matters: the first rule that fires wins. This order prevents a
+generic day reference from overriding a direct completion or stopping
+statement, and prevents a title from overriding what the creator actually
+said in the video.
+Body completion. Patterns must be adjacent to 75 Hard / the
+   challenge / it — the loose "75 hard ... done" pattern from v1 is
+   gone. "We did it" and "I'm done" only count when "75" appears in
+   the same sentence, unless the title already signals completion.
+   "When / if / until I'm done" does not count. A future or
+   hypothetical marker (will, going to, gonna, plan to, hope to, want
+   to, if I, once I, ...) before the match in the same sentence
+   disqualifies it, and a generic subject ("people / you / they
+   complete it") or "how to" before the match disqualifies it. A
+   strong quit pattern in the same sentence cancels the completion
+   (a video that says "today is day 75" and "we did pretty much fail
+   the challenge" is a failure, not a completion). A "day 75" plus a
+   present-tense cue ("completed / finished / done / did it / we did /
+   officially complete") in the same sentence also counts. Blocked:
+   if the last title's highest Day N is below 75, the attempt is
+   mid-challenge, so a body completion in that video is about a
+   previous attempt and does not count.
+**Body quit vs body restart — whichever is stated LAST in the last
+   transcript wins.** A video that says both "I gave up" and "I'm
+   going to start over" is decided by the order the statements appear
+   in.
+Body quit alone.
+Title completion. The title signals completion (Day 75, "75
+   Hard ... complete", finale, final day, "finishing 75 Hard",
+   "after / post 75 Hard", "75 Hard ... end / ended", "full journey",
+   "we did it", "I did it", "I completed"). A title completion
+   outranks a body restart mentioned alone.
+Body restart alone.
+Title quit. The title signals failing or quitting (failed,
+   failing, quit, gave up). "I Quit the Winter Arc" does not count,
+   and neither does quitting a job, work, or school.
+Title restart ("starting over", "restart").
+Health / pause (see below).
+Still (see below).
+No explicit acknowledgment.
+Restart rules (v4–v7)
+A restart only counts when it is actually happening, in the present or
+past tense ("I am starting over", "back to day one", "I restarted").
+The restart must have a first-person pronoun ("I / I'm / I'll / we /
+  we're / we'll / my") in the 40 characters immediately before the
+  match, and the LAST pronoun before the match governs — "I think you
+  should start over" is addressed to someone else, not a restart.
+Future / intention forms before the match are filtered out: will,
+  going to, gonna, I'll, I will, ready to, need to, want to, plan to,
+  planning to, intend to, about to. "I'm going to start over ... come
+  Monday morning I'm gonna do it" is a plan, not a restart; "I am
+  starting over tomorrow, back to day one" still counts, because the
+  future marker is only a timing word after the match.
+Negation is filtered: "why I'm NOT restarting it" is not a restart.
+"Tired of / sick of / fed up with" immediately before the match is
+  past motivation, not a restart ("tired of starting over" as a reason
+  for starting). A genuine restart after such a phrase still counts
+  when the phrase is not immediately before the match.
+Generic rule explanations ("if you fail a phase you have to restart")
+  and caption noise ("start over the front car") have no first-person
+  subject nearby and do not count.
+Quit rules (v4–v7)
+"I quit" / "I gave up" do not count when the object is a job, work,
+  or school — either in the sentence itself or in the neighbouring
+  sentences (employee / employer / boss / job nearby).
+A quit about a previous attempt does not count as this attempt's
+  outcome. The guard is local to ±150 characters around the match
+  ("last time", "last attempt", "previous attempt", or a day number
+  higher than the last title's day) — auto-captions can be a single
+  35,000-character run-on sentence, so a "last time" 25,000 characters
+  away is unrelated to the quit.
+A quit the speaker immediately retracts in the neighbouring
+  sentences is not a quit: "I have stuck to it", "I'm continuing to do
+  it", "I might as well finish", "go ahead and complete it". Merely
+  saying "I kept going" does NOT retract a quit — someone can fail the
+  challenge and keep doing the days.
+New in v7: "have to / had to end the challenge or series" and
+  "ended up stopping / quitting / giving up" are quit patterns. A body
+  quit outranks a title completion, so a "Life Post 75 Hard" title
+  does not override the creator's own "I ended up stopping".
+Health / pause rules (v4–v6)
+A health word (injury, sick, illness, hospital, doctor, medical,
+  pain) and a stop word (stop, quit, fail, couldn't, pause, unable,
+  not continuing) must appear in the SAME sentence.
+Health and stop words use explicit word boundaries and inflections
+  only: "quite" is not "quit", and "painting" is not "pain".
+A pause is cancelled when a continuation appears in the neighbouring
+  sentences (±3): "didn't quit", "did not quit", "haven't given up",
+  "not going to quit / stop", "we did it", "still going". Someone who
+  is ill but says "we didn't quit" and keeps going is not paused.
+Still rules
+Still cues: a day number ("day N"), "still doing", "still going",
+"still fighting", "continuing", "tomorrow ... day", "next day".
+Sentences matching a finale ("finale / final day / last day / day 75")
+or a negation ("not continuing", "no longer", "not doing", "stopped
+doing", "not going to continue") are skipped.
+Confidence
+high: at least two distinct matching patterns support the
+  category.
+medium: one direct pattern supports the category.
+low: no explicit reason or stopping explanation was found.
+verified: the outcome was manually verified on YouTube (see
+  Verified overrides below). Only those seven rows carry this
+  confidence.
+Evidence and the plain-English reason
+Every outcome carries a plain-English outcome_reason (added in v6),
+so a wrong label can be spotted without re-reading the transcript.
+Evidence is shown as a window around the actual match (200 characters
+before, 400 after), so the matched words stay visible even in a very
+long run-on sentence. A title-based label shows the title itself as its
+evidence, not unrelated body text from the last video.
+The CSV preserves the creator, transcript count, first/last dates,
+paths, YouTube IDs, last title and title signal, start and outcome
+categories with confidence, matched patterns, the plain-English reason,
+the verified-override flag, the derived stopping flag, and the evidence
+excerpts. Outputs are all_creators_start_stop_analysis_v7.csv,
+all_creators_start_stop_category_summary_v7.csv, and
+all_creators_start_stop_review_v7.txt.
+Verified overrides (v7)
+Seven rows were manually verified on YouTube on 2026-11-08 and are
+overridden with their verified outcome, marked verified_override=yes
+in the CSV. The regex fixes in v7 already produce the same labels on
+clean transcripts, so the overrides are a backstop for garbled local
+files — a garbled local-whisper transcript can never flip a verified
+verdict back. No unexamined row is overridden.
+Alyssa Orlando → still. "I'm still going strong ... I'm not giving
+  up ... I'm going to just go ahead and complete it" — the "starting
+  over" is a future plan after completing, for the year program.
+Azula Jean Vlogs → quit. "I gave up ... I'm going to start over ...
+  come Monday morning I'm gonna do it" — quit this attempt; the
+  restart is a future plan, not yet done.
+Hunter Fulop → quit. "I'm going to have to end the series and I'll
+  retry in a couple of weeks" — ending this attempt; the retry is
+  future.
+Lifewithtemeatryus → still. "I'm just kind of ready to restart" is
+  intention only, in her most productive week on the challenge
+  (Day 60–61).
+Morgan Green → quit. "I did for a few weeks whatever and then I
+  ended up stopping" — her linked videos are Days 1–14 only; the
+  sheet's Day 75 slot links a "WHAT I EAT IN A DAY" video, not a
+  Day 75 vlog.
+KD SHARMA (Kush) → still. Day 23 video, no restart statement in the
+  transcript or description, closes saying he will meet viewers
+  tomorrow. The local file is garbled local-whisper.
+Millicent → still. Flu, but "we did it", "I'm surprised we haven't
+  given up 7 Days in sick", "I've got 10 more weeks to go". The local
+  file spells days out ("day seven / nine").
+Manual verification (2026-11-08)
+Tier 1 (4 videos: Sara Michele, Kz journey, KD SHARMA, Millicent) and
+the full check (30 videos: all 7 quit, all 5 restarted, all title-only
+completions, Tier 2 weak completions) were checked on YouTube itself,
+against fresh captions pulled with yt-dlp (28 of 30) and, where captions
+were missing or blocked, against the video page, description, and audio
+in a browser (8 videos). Findings: all 7 quit labels confirmed; only 1
+of 5 restarted labels was a real restart; all title-only completions
+confirmed except Morgan Green. The full evidence is in
+manual_verification_v7.md.
+Current run (v7, run 2026-11-08)
+Creator folders: 92
+Successfully analyzed: 90
+Not analyzed: processing_logs and Toshu (no usable dated transcript)
+Starting categories:
+challenge_or_curiosity: 23
+accountability_or_social: 22
+discipline_or_mental_toughness: 16
+health_or_weight_change: 6
+personal_transformation: 2
+no_explicit_start_reason: 21
+not_analyzed: 2
+Outcome categories:
+completed_or_day_75: 31
+explicitly_quit_or_stopped: 10
+restarted_or_reset: 1
+paused_health_or_injury: 0
+still_participating_at_last_video: 33
+no_explicit_stopping_acknowledgment: 15
+not_analyzed: 2
+Note on paused = 0: this is not evidence that nobody paused. All three
+paused labels in the earlier v5 run were wrong when checked on YouTube,
+and the v6/v7 health rules (same-sentence match plus the continuation
+guard) now label those creators still or completed. A paused count of 0
+is a property of this classifier's evidence bar, not a finding about the
+creators.
+Verification of the classifier itself
+python3 transcript_analysis_v7.py --selftest passes 65/65 cases,
+including the real YouTube-verified passages. On the fresh YouTube
+transcripts, the v7 regex alone (no overrides) agrees with the manual
+verdicts on 24 of 24 transcripts, and on 7 of 7 browser-checked
+excerpts. The v7 run on the real transcripts was audited by script:
+the diff against v6 is the 7 predicted rows (all confirmed, all 7
+verified overrides firing) plus one genuine improvement — Infinite
+Alchemy Life Coaching, no explicit → still, via the new "still going"
+cue on a Day 38 video.
+Evidence and limitations
+The CSV and review report preserve the transcript paths, YouTube IDs,
+dates, confidence, and matching excerpts. Human review is required
+before using a category as a research claim. Possible errors include
+hypothetical references to Day 75, discussion of another person's
+experience, imperfect automatic subtitles, missing videos, missing
+subtitles, and creators who stopped uploading without stopping the
+challenge.
+Additional limitations specific to this dataset:
+STOP ACKNOWLEDGED is derived from the outcome label, not measured
+  from the text. "No" for a completed creator is tautological. Do not
+  report it as a finding.
+Some local transcripts are garbled local-whisper captions (KD
+  SHARMA, Millicent, and others), which can hide or invent day
+  numbers and restart statements. The verified overrides cover the
+  seven rows that were manually checked; other rows rest on the local
+  files alone.
+One remaining weak-evidence completion: Malang Rahi's completion
+  rests on a garbled "My name is Day 75" plus a Day 75
+  results/transformation title. The label is almost certainly right;
+  the body evidence is thin.
+A creator's series can contain more than one attempt, and the
+  classifier reads only the earliest and latest dated transcripts. A
+  Day 75 video about a previous attempt does not make the current
+  attempt completed, and a failure in a previous attempt does not make
+  the current attempt a failure — the Day < 75 title block and the
+  local past-attempt guards exist for exactly this reason.
+The counts above are the v7 run's screening output, verified as
+  described. Do not cite them as research claims without the manual
+  verification in manual_verification_v7.md.
+
+
+

@@ -1,0 +1,10 @@
+Backup: /home/ganand/Documents/Youtube-Persistence/Code/Model/Dataset Split Backup 20261118_175929
+Requested holdout creators: 11
+Matched holdout creators: 11
+Unmatched names: []
+Training creators: 79
+Training attempts: 94
+Test creators: 11
+Test attempts: 13
+Creator overlap: 0
+Validation: PASS

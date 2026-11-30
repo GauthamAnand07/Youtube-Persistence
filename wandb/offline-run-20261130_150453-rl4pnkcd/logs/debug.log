@@ -1,0 +1,23 @@
+2026-11-30 15:04:53,822 INFO    MainThread:498882 [wandb_setup.py:_flush():81] Current SDK version is 0.31.0
+2026-11-30 15:04:53,823 INFO    MainThread:498882 [wandb_setup.py:_flush():81] Configure stats pid to 498882
+2026-11-30 15:04:53,823 INFO    MainThread:498882 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-11-30 15:04:53,823 INFO    MainThread:498882 [wandb_init.py:setup_run_log_directory():740] Logging user logs to /home/ganand/Documents/Youtube-Persistence/wandb/offline-run-20261130_150453-rl4pnkcd/logs/debug.log
+2026-11-30 15:04:53,823 INFO    MainThread:498882 [wandb_init.py:setup_run_log_directory():741] Logging internal logs to /home/ganand/Documents/Youtube-Persistence/wandb/offline-run-20261130_150453-rl4pnkcd/logs/debug-internal.log
+2026-11-30 15:04:53,823 INFO    MainThread:498882 [wandb_init.py:init():784] calling init triggers
+2026-11-30 15:04:53,823 INFO    MainThread:498882 [wandb_init.py:init():789] wandb.init called with sweep_config: {}
+config: {'input': 'attempt_id', 'n_names': 94, 'n_examples': 94, 'hidden': 64, 'lr': 0.01, 'epochs': 1000, 'max_possible_acc': 1.0, '_wandb': {}}
+2026-11-30 15:04:53,823 INFO    MainThread:498882 [wandb_init.py:init():832] starting backend
+2026-11-30 15:04:54,027 INFO    MainThread:498882 [wandb_init.py:init():847] sending inform_init request
+2026-11-30 15:04:54,038 INFO    MainThread:498882 [wandb_init.py:init():852] backend started and connected
+2026-11-30 15:04:54,070 INFO    MainThread:498882 [wandb_init.py:init():922] updated telemetry
+2026-11-30 15:04:54,080 INFO    MainThread:498882 [wandb_init.py:init():940] communicating run to backend with 90.0 second timeout
+2026-11-30 15:04:54,086 INFO    MainThread:498882 [wandb_init.py:init():977] starting run threads in backend
+2026-11-30 15:04:54,220 INFO    MainThread:498882 [wandb_run.py:_console_start():2528] atexit reg
+2026-11-30 15:04:54,220 INFO    MainThread:498882 [wandb_run.py:_redirect():2378] redirect: wrap_raw
+2026-11-30 15:04:54,220 INFO    MainThread:498882 [wandb_run.py:_redirect():2447] Wrapping output streams.
+2026-11-30 15:04:54,220 INFO    MainThread:498882 [wandb_run.py:_redirect():2470] Redirects installed.
+2026-11-30 15:04:54,335 INFO    MainThread:498882 [wandb_init.py:init():1015] run started, returning control to user process
+2026-11-30 15:04:54,591 INFO    MainThread:498882 [wandb_run.py:_finish():2300] finishing run 75hard-toy-overfit/rl4pnkcd
+2026-11-30 15:04:54,591 INFO    MainThread:498882 [wandb_run.py:_atexit_cleanup():2495] got exitcode: 0
+2026-11-30 15:04:54,592 INFO    MainThread:498882 [wandb_run.py:_restore():2477] restore
+2026-11-30 15:04:54,592 INFO    MainThread:498882 [wandb_run.py:_restore():2483] restore done

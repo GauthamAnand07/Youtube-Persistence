@@ -1,0 +1,16 @@
+VIDEO LENGTH VS POSTING VOLUME
+Videos: 3,455; creators: 90
+Challenge videos: 3,004; creators: 89
+
+All videos: mean length vs count: n=90, Spearman rho=-0.076, p=0.4777; Pearson r=-0.063, p=0.5548
+All videos: median length vs count: n=90, Spearman rho=-0.137, p=0.197; Pearson r=-0.115, p=0.2807
+Challenge videos: mean length vs count: n=88, Spearman rho=-0.110, p=0.3096; Pearson r=-0.063, p=0.5625
+Challenge videos: median length vs count: n=88, Spearman rho=-0.154, p=0.1507; Pearson r=-0.105, p=0.3321
+Days 1-10 mean length vs eventual count: n=81, Spearman rho=-0.015, p=0.8976; Pearson r=0.048, p=0.6673
+Days 1-10 median length vs eventual count: n=81, Spearman rho=-0.055, p=0.6235; Pearson r=0.012, p=0.9171
+Days 1-10 mean length vs maximum day: n=81, Spearman rho=0.109, p=0.3318; Pearson r=0.068, p=0.5439
+
+Spearman is primary because counts and durations are skewed.
+Correlation is not causation.
+Whole-period averages are retrospective; Days 1-10 is the cleaner predictive check.
+No stored test/train flag was found, so this is exploratory rather than held-out validation.

@@ -1,0 +1,13 @@
+ATTEMPT DATASET VALIDATION
+Creators: 90
+Attempts: 107
+Creators with multiple attempts: 14
+Videos discovered: 3454
+Videos assigned: 3454
+Unassigned videos: 0
+Duplicate video assignments: 0
+Duplicate attempt IDs: 0
+Attempts missing outcomes: 0
+Attempts requiring manual review: 0
+Videos in day-1-to-7 windows: 504
+Structural validation: PASS

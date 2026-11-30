@@ -1,0 +1,14 @@
+dimension,category,creator_count
+start_reason,accountability_or_social,22
+start_reason,challenge_or_curiosity,23
+start_reason,discipline_or_mental_toughness,16
+start_reason,health_or_weight_change,6
+start_reason,no_explicit_start_reason,21
+start_reason,not_analyzed,2
+start_reason,personal_transformation,2
+outcome,completed_or_day_75,31
+outcome,explicitly_quit_or_stopped,10
+outcome,no_explicit_stopping_acknowledgment,15
+outcome,not_analyzed,2
+outcome,restarted_or_reset,1
+outcome,still_participating_at_last_video,33

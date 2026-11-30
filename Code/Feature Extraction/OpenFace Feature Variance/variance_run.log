@@ -1,0 +1,34 @@
+CREATORS ['RosetheLourdes', 'Body On Purpose with Chris', 'JohansenFF', 'Gireesh Fitness', 'Dasia Sade']
+FEATURES 709
+     feature  mean_creator_variance  median_creator_variance  creators  total_observations   feature_group  rank_within_group
+        x_16           58665.085191             51155.145689         5             4267803     2d_landmark                1.0
+        x_15           58373.562806             51101.688876         5             4267803     2d_landmark                2.0
+        x_26           58050.927601             50961.387480         5             4267803     2d_landmark                3.0
+        x_14           57910.307919             50920.550705         5             4267803     2d_landmark                4.0
+        x_25           57403.080700             50468.198196         5             4267803     2d_landmark                5.0
+         Z_8          474358.143481            434011.397600         5             4267803     3d_landmark                1.0
+         Z_7          474530.024835            433661.416610         5             4267803     3d_landmark                2.0
+        Z_58          475043.319636            433037.879927         5             4267803     3d_landmark                3.0
+         Z_9          473946.447682            433016.302456         5             4267803     3d_landmark                4.0
+        Z_59          475223.630741            432938.006343         5             4267803     3d_landmark                5.0
+      AU25_r               1.000707                 0.849429         5             4267803     action_unit                1.0
+      AU07_r               0.748013                 0.773903         5             4267803     action_unit                2.0
+      AU01_r               0.782867                 0.679296         5             4267803     action_unit                3.0
+      AU02_r               0.927553                 0.661627         5             4267803     action_unit                4.0
+      AU45_r               0.974522                 0.620488         5             4267803     action_unit                5.0
+gaze_angle_x               0.062729                 0.074183         5             4267803            gaze                1.0
+    gaze_1_x               0.052589                 0.060796         5             4267803            gaze                2.0
+    gaze_0_x               0.055550                 0.060604         5             4267803            gaze                3.0
+gaze_angle_y               0.033678                 0.037822         5             4267803            gaze                4.0
+    gaze_0_y               0.028997                 0.031584         5             4267803            gaze                5.0
+     pose_Tz          525618.747476            491127.778935         5             4267803       head_pose                1.0
+     pose_Tx           96591.932597             89057.652638         5             4267803       head_pose                2.0
+     pose_Ty           38220.215176             34554.682798         5             4267803       head_pose                3.0
+     pose_Ry               0.087774                 0.097565         5             4267803       head_pose                4.0
+     pose_Rx               0.048674                 0.051003         5             4267803       head_pose                5.0
+ eye_lmk_Z_8          354552.518313            328963.664728         5             4267803 model_parameter                1.0
+ eye_lmk_Z_9          354540.690654            328939.601974         5             4267803 model_parameter                2.0
+eye_lmk_Z_19          354484.046555            328890.378801         5             4267803 model_parameter                3.0
+eye_lmk_Z_10          354457.317927            328790.199355         5             4267803 model_parameter                4.0
+eye_lmk_Z_18          354410.071328            328778.842448         5             4267803 model_parameter                5.0
+SAVED /home/ganand/Documents/Youtube-Persistence/Code/Data Analysis/OpenFace Feature Variance
